@@ -3,7 +3,7 @@
 
 package:
   name: r-hgnchelper
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 91d4c90bf54b4b49a4aaf58cbef3f23eae7c5e93c6b19f48e986495d9a8a93e9
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
